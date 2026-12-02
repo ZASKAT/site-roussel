@@ -15,7 +15,7 @@ Exporter les rapports au format HTML dans ce dossier. Garder les exports origina
 | Page | Rapport avant | Rapport après |
 |---|---|---|
 | Accueil | [lighthouse-avant-accueil.html](./lighthouse-avant-accueil.html) — export présent | [lighthouse-apres-alt-titres.html](./lighthouse-apres-alt-titres.html) — mesure du 2026-12-02 à 12 h 29 |
-| Bouquets | À exporter | Mesure échouée (NO_FCP) : [lighthouse-echec-bouquets-no-fcp.html](./lighthouse-echec-bouquets-no-fcp.html) — à refaire |
+| Bouquets | À exporter | [lighthouse-apres-bouquets.html](./lighthouse-apres-bouquets.html) — mesure valide du 2026-12-02 à 14 h 26 |
 | Ateliers | À exporter | À exporter |
 | Livraison | À exporter | À exporter |
 | Contact | À exporter | À exporter |
@@ -26,3 +26,5 @@ Pour chaque rapport, reporter les scores dans `audit-seo.md`. Ne pas recopier un
 La mesure intermédiaire [lighthouse-apres-titre-accueil.html](./lighthouse-apres-titre-accueil.html) affiche SEO 61, Performance 75, Accessibilité 91 et Bonnes pratiques 96; elle signale encore un blocage d'indexation. La nouvelle mesure affiche SEO 100, Performance 74, Accessibilité 100 et Bonnes pratiques 96. Elle confirme aussi le passage des audits d'indexation, d'attributs `alt` et d'ordre des titres.
 
 La mesure de `bouquets.html` du 2026-12-02 à 14 h 19 a échoué avec `NO_FCP` (« The page did not paint any content »). Le rapport exporté ne fournit pas de scores valides; relancer Lighthouse en gardant la page visible pendant le chargement.
+
+La nouvelle mesure de `bouquets.html`, effectuée à 14 h 26 avec Lighthouse 13.5.0, Moto G Power (2022) et Slow 4G simulé, est valide : SEO 100, Performance 75, Accessibilité 100 et Bonnes pratiques 96. Le rapport d'échec précédent est conservé comme trace, mais n'est plus la mesure à refaire.
