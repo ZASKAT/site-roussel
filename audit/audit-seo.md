@@ -26,7 +26,7 @@ Avant de modifier le code, lancer Lighthouse pour chaque page. Enregistrer les e
 
 | Page | URL testée | Appareil / réglages | Fichier du rapport |
 |---|---|---|---|
-| Accueil | `http://localhost:8080/` | À compléter | `lighthouse-avant-accueil.html` |
+| Accueil | `http://127.0.0.1:5500/index.html` | Moto G Power, Slow 4G, Lighthouse 13.5.0 | `lighthouse-avant-accueil.html` et `lighthouse-apres-titre-accueil.html` (intermédiaire) |
 | Bouquets | `http://localhost:8080/bouquets` | À compléter | À compléter |
 | Ateliers | `http://localhost:8080/ateliers` | À compléter | À compléter |
 | Livraison | `http://localhost:8080/livraison` | À compléter | À compléter |
@@ -49,7 +49,10 @@ Un constat doit décrire ce qui est observé, pas une cause supposée. Chaque li
 
 | ID | Page / fichier | Priorité | Constat observé | Preuve précise | Correction prévue | Vérification après correction | Commit |
 |---|---|---|---|---|---|---|---|
-| 1 | Accueil (`index.html`) | P1 — Important | Le titre de la page était générique et ne précisait ni la boutique ni la ville. | Avant : `<title>Accueil</title>` dans le `<head>` de `index.html`. | Remplacé par le titre demandé; voir le `<head>` de `index.html`. | Après : vérifier le `<title>` dans le `<head>` et confirmer le nouveau titre dans le rapport Lighthouse après. | À renseigner |
+| 1 | Accueil (`index.html`) | P1 — Important | Le titre de la page était générique et ne précisait ni la boutique ni la ville. | Avant : `<title>Accueil</title>` dans le `<head>` de `index.html`. | Remplacé par le titre demandé; voir le `<head>` de `index.html`. | Le titre est présent dans le code. Le rapport intermédiaire après titre seul donne 61 en SEO; le blocage d'indexation (constat 2) reste visible. | `99a2b1b` |
+| 2 | Accueil (`index.html`, `robots.txt`) | P0 — Bloquant | Lighthouse indique « Page is blocked from indexing ». | Rapport `lighthouse-apres-titre-accueil.html`; avant correction, `index.html` portait `noindex, nofollow` et un canonical vers la préproduction; `robots.txt` interdisait tout le site avec `Disallow: /`. | Suppression de `noindex`, canonical vers `https://fleurs-roussel.fr/` et retrait de l'interdiction globale dans `robots.txt`. | Le code ne contient plus le blocage; une nouvelle mesure Lighthouse après cette correction reste à faire. | Corrige le blocage d'indexation |
+| 3 | Accueil (`index.html`) | P1 — Important | Lighthouse signale une image sans attribut `alt`. | Rapport : « Image elements do not have [alt] attributes »; preuve source : l'image `images/accueil.jpg` n'a pas d'attribut `alt`. | À corriger après vérification visuelle de l'image. | À vérifier après correction. | À faire |
+| 4 | Accueil (`index.html`) | P2 — Amélioration | Lighthouse signale des titres qui ne descendent pas dans un ordre séquentiel. | Rapport : « Heading elements are not in a sequentially-descending order »; le code source contient plusieurs `<h1>`. | À analyser puis à corriger sans changer la hiérarchie visuelle. | À vérifier après correction. | À faire |
 
 Repères de priorité :
 
@@ -91,7 +94,7 @@ Relancer Lighthouse sur les mêmes pages avec les mêmes réglages qu'à l'étap
 
 | Page | SEO avant | SEO après | Accessibilité avant | Accessibilité après | Performance avant | Performance après | Bonnes pratiques avant | Bonnes pratiques après |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Accueil | À relever | À relever | À relever | À relever | À relever | À relever | À relever | À relever |
+| Accueil | 61 | À relever | 91 | À relever | 75 | À relever | 96 | À relever |
 | Bouquets | À relever | À relever | À relever | À relever | À relever | À relever | À relever | À relever |
 | Ateliers | À relever | À relever | À relever | À relever | À relever | À relever | À relever | À relever |
 | Livraison | À relever | À relever | À relever | À relever | À relever | À relever | À relever | À relever |
@@ -99,6 +102,10 @@ Relancer Lighthouse sur les mêmes pages avec les mêmes réglages qu'à l'étap
 | Mentions légales | À relever | À relever | À relever | À relever | À relever | À relever | À relever | À relever |
 
 Ne pas inscrire de score avant d'avoir lu le rapport correspondant. Vérifier notamment le seuil SEO demandé (95) et qu'il n'y a pas de baisse en accessibilité ou en performance.
+
+### Mesure intermédiaire de l'accueil
+
+Les rapports avant (11 h 48) et après la correction du titre seulement (12 h 15) affichent respectivement **SEO 61, Performance 75, Accessibilité 91 et Bonnes pratiques 96**. Ils ont été capturés sur Moto G Power, avec Slow 4G, Lighthouse 13.5.0 et Chromium 157. Le rapport après titre signale encore le blocage d'indexation; il ne constitue donc pas la mesure finale après correction de tous les constats.
 
 ## 10. Préparer le compte rendu
 
