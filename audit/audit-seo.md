@@ -26,7 +26,7 @@ Avant de modifier le code, lancer Lighthouse pour chaque page. Enregistrer les e
 
 | Page | URL testée | Appareil / réglages | Fichier du rapport |
 |---|---|---|---|
-| Accueil | `http://127.0.0.1:5500/index.html` | Moto G Power (2022), Slow 4G simulé, Opera 140.0 / Chromium 157, Lighthouse 13.5.0 | `lighthouse-avant-accueil.html`, `lighthouse-apres-titre-accueil.html` (intermédiaire) et `lighthouse-apres-alt-titres.html` |
+| Accueil | `http://127.0.0.1:5500/index.html` | Moto G Power (2022), Slow 4G simulé, Opera 140.0 / Chromium 157, Lighthouse 13.5.0 | `lighthouse-avant-accueil.html`, `lighthouse-apres-titre-accueil.html` (intermédiaire), `lighthouse-apres-alt-titres.html` (avant passage au SVG) et `lighthouse-apres-svg-accueil.html` |
 | Bouquets | `http://127.0.0.1:5500/bouquets.html` | Moto G Power (2022), Slow 4G simulé, Lighthouse 13.5.0 | `lighthouse-apres-bouquets.html` (mesure valide); tentative échouée conservée séparément |
 | Ateliers | `http://localhost:8080/ateliers` | À compléter | À compléter |
 | Livraison | `http://localhost:8080/livraison` | À compléter | À compléter |
@@ -94,7 +94,7 @@ Relancer Lighthouse sur les mêmes pages avec les mêmes réglages qu'à l'étap
 
 | Page | SEO avant | SEO après | Accessibilité avant | Accessibilité après | Performance avant | Performance après | Bonnes pratiques avant | Bonnes pratiques après |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Accueil | 61 | 100 | 91 | 100 | 75 | 74 | 96 | 96 |
+| Accueil | 61 | 100 | 91 | 100 | 75 | 100 | 96 | 96 |
 | Bouquets | À relever | 100 | À relever | 100 | À relever | 75 | À relever | 96 |
 | Ateliers | À relever | À relever | À relever | À relever | À relever | À relever | À relever | À relever |
 | Livraison | À relever | À relever | À relever | À relever | À relever | À relever | À relever | À relever |
@@ -109,7 +109,9 @@ La tentative de mesure de Bouquets du 2026-12-02 à 14 h 19 a échoué (`NO_FCP`
 
 Les rapports avant (11 h 48) et après la correction du titre seulement (12 h 15) affichent respectivement **SEO 61, Performance 75, Accessibilité 91 et Bonnes pratiques 96**. Ils ont été capturés sur Moto G Power, avec Slow 4G, Lighthouse 13.5.0 et Chromium 157. Le rapport après titre signale encore le blocage d'indexation.
 
-Le rapport du 2026-12-02 à 12 h 29, après les corrections d'indexation, des textes alternatifs et de la hiérarchie des titres, affiche **SEO 100, Performance 74, Accessibilité 100 et Bonnes pratiques 96**. Les audits d'indexation, d'attributs `alt` et d'ordre des titres passent. La performance est inférieure d'un point à la mesure initiale (75 à 74) : le critère « sans baisse de performance » n'est donc pas validé par cette mesure et doit être revérifié.
+Le rapport du 2026-12-02 à 12 h 29, après les corrections d'indexation, des textes alternatifs et de la hiérarchie des titres, mais avant le remplacement du JPG, affiche **SEO 100, Performance 74, Accessibilité 100 et Bonnes pratiques 96**. À cette étape, la performance était inférieure d'un point à la mesure initiale.
+
+Le rapport du 2026-12-02 à 14 h 36, après le remplacement de `accueil.jpg` par `accueil.svg`, affiche **SEO 100, Performance 100, Accessibilité 100 et Bonnes pratiques 96**. Les audits d'indexation, d'attributs `alt` et d'ordre des titres passent. Par rapport à la mesure initiale, aucun des quatre scores n'a baissé dans ce rapport.
 
 ## 10. Préparer le compte rendu
 
