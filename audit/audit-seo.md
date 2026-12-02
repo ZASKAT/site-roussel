@@ -16,9 +16,13 @@ Choisir **3 à 5 requêtes** correspondant à la clientèle locale et aux occasi
 
 | Requête | Source / justification | Intention | Page visée |
 |---|---|---|---|
-| À compléter | À compléter | À compléter | À compléter |
-| À compléter | À compléter | À compléter | À compléter |
-| À compléter | À compléter | À compléter | À compléter |
+| fleuriste Blois | Expression citée par Madame Roussel dans `pdf/message-cliente-6b06fe543e54a326624491.pdf` : elle indique qu'elle tape « fleuriste Blois » sur Google. | Trouver un fleuriste à Blois et découvrir la boutique. | Accueil (`index.html`) |
+| livraison de fleurs à Blois | Expression citée par Madame Roussel; elle dit que des clients l'appellent après cette recherche. | Trouver un service de livraison de fleurs à Blois. | Livraison (`livraison.html`) |
+| bouquet anniversaire Blois | Piste déduite du message de la cliente (ses clients viennent pour un anniversaire) et de l'occasion « anniversaire » dans `data/bouquets.json`; la formulation exacte n'est pas citée par la cliente. | Choisir un bouquet pour un anniversaire à Blois. | Bouquets (`bouquets.html`) |
+| fleurs pour obsèques Blois | Piste déduite du message de la cliente (clients venant pour des obsèques) et de la fiche « Hommage » dans `data/bouquets.json`, qui décrit une gerbe livrée au funérarium de Blois; la formulation exacte n'est pas citée par la cliente. | Commander des fleurs de deuil pour des obsèques à Blois. | Bouquets (`bouquets.html`) |
+| atelier floral Blois | Piste déduite du message de la cliente sur ses ateliers du samedi et de la page Ateliers; la formulation exacte n'est pas citée par la cliente. | Découvrir ou réserver un atelier de composition florale à Blois. | Ateliers (`ateliers.html`) |
+
+Seules les deux premières expressions sont rapportées comme recherches effectivement tapées ou utilisées par les clients. Les trois autres sont des hypothèses de requêtes fondées sur les occasions et services cités; aucun volume de recherche n'a été vérifié.
 
 ## 3. Mesurer avant les corrections
 
