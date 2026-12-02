@@ -44,7 +44,7 @@
       ],
       "image": "images/bouquets/bouquet-du-marche.svg",
       "notes": "Renoncules, marguerites et brins de lavande. Change toutes les semaines selon ce que je trouve chez les producteurs.",
-      "description": "",
+      "description": "Bouquet composé de renoncules, de marguerites et de brins de lavande. Sa composition change chaque semaine selon les fleurs disponibles chez les producteurs.",
       "alt": "Illustration d'un bouquet de fleurs orange, jaunes, blanches et bordeaux avec des brins violets dans un vase"
     },
     {
@@ -57,7 +57,7 @@
       ],
       "image": "images/bouquets/roses-anciennes.svg",
       "notes": "Roses parfumées de mon rosiériste de Touraine, en camaïeu framboise. Mme Pottier en prend un tous les vendredis pour sa mère, à la résidence des Tilleuls.",
-      "description": "",
+      "description": "Roses parfumées en camaïeu de framboise, issues d'un rosiériste de Touraine.",
       "alt": "Illustration de fleurs rondes roses, framboise et bordeaux dans un vase"
     },
     {
@@ -69,7 +69,7 @@
       ],
       "image": "images/bouquets/champetre.svg",
       "notes": "Fleurs des champs, lavande et feuillages. Esprit bord de Loire.",
-      "description": "",
+      "description": "Fleurs des champs, lavande et feuillages, dans un esprit de bord de Loire.",
       "alt": "Illustration de fleurs blanches et jaunes avec des brins violets dans un vase"
     },
     {
@@ -82,7 +82,7 @@
       ],
       "image": "images/bouquets/douceur-de-maman.svg",
       "notes": "Pour la fête des mères. Livraison offerte (opération de mai 2026). Pivoines roses si la saison le permet, sinon renoncules roses.",
-      "description": "",
+      "description": "Bouquet proposé pour la fête des mères, avec des pivoines roses si la saison le permet, sinon des renoncules roses.",
       "alt": "Illustration d'un bouquet de fleurs roses et blanches avec des touches de jaune dans un vase vert"
     },
     {
@@ -94,7 +94,7 @@
       ],
       "image": "images/bouquets/blanc-pur.svg",
       "notes": "Roses blanches, lisianthus et eucalyptus. Jamais de lys : c'est toxique pour les chats, je le dis toujours aux clients.",
-      "description": "",
+      "description": "Roses blanches, lisianthus et eucalyptus. Cette composition ne contient pas de lys.",
       "alt": "Illustration de fleurs blanches et jaune pâle avec des tiges vertes dans un vase"
     },
     {
@@ -106,7 +106,7 @@
       ],
       "image": "images/bouquets/le-petit-mot.svg",
       "notes": "Petit bouquet rond pour dire merci. Le moins cher de la boutique.",
-      "description": "",
+      "description": "Petit bouquet rond à offrir pour dire merci.",
       "alt": "Illustration de fleurs jaunes, blanches et bordeaux dans un petit vase"
     },
     {
@@ -119,7 +119,7 @@
       ],
       "image": "images/bouquets/soleil-d-automne.svg",
       "notes": "Tournesols, chrysanthèmes orangés, branches de baies. De septembre à novembre seulement.",
-      "description": "",
+      "description": "Tournesols, chrysanthèmes orangés et branches de baies. Proposé de septembre à novembre.",
       "alt": "Illustration de fleurs orange, jaunes, blanches et bordeaux avec des tiges violettes dans un vase vert"
     },
     {
@@ -131,7 +131,7 @@
       ],
       "image": "images/bouquets/hommage.svg",
       "notes": "Gerbe pour les obsèques, tons blancs et verts. Je la livre directement au funérarium de Blois.",
-      "description": "",
+      "description": "Gerbe en tons blancs et verts pour les obsèques, livrée directement au funérarium de Blois.",
       "alt": "Illustration d'un bouquet de fleurs blanches et de feuillages verts dans un vase"
     },
     {
@@ -143,7 +143,7 @@
       ],
       "image": "images/bouquets/bienvenue-bebe.svg",
       "notes": "Tons pastel, roses et gypsophile. Livraison à la maternité possible, après accord du service.",
-      "description": "",
+      "description": "Composition aux tons pastel avec des roses et du gypsophile. Livraison possible à la maternité après accord du service.",
       "alt": "Illustration de fleurs roses et blanches avec des touches de bleu dans un vase"
     },
     {
@@ -156,7 +156,7 @@
       ],
       "image": "images/bouquets/pivoine-poudree.svg",
       "notes": "Pivoines roses, eucalyptus, gypsophile. Seulement en mai et en juin.",
-      "description": "",
+      "description": "Pivoines roses, eucalyptus et gypsophile. Proposé uniquement en mai et en juin.",
       "alt": "Illustration de fleurs rondes roses et framboise dans un vase"
     },
     {
@@ -169,7 +169,7 @@
       ],
       "image": "images/bouquets/orchidee-blanche.svg",
       "notes": "Orchidée blanche en pot, cache-pot en zinc. Tient des semaines, il suffit de l'arroser une fois par semaine.",
-      "description": "",
+      "description": "Orchidée blanche en pot avec cache-pot en zinc. Un arrosage par semaine lui suffit et elle peut durer plusieurs semaines.",
       "alt": "Illustration de fleurs blanches et roses avec des fleurs framboise dans un vase vert"
     },
     {
@@ -181,7 +181,7 @@
       ],
       "image": "images/bouquets/coup-de-coeur.svg",
       "notes": "Grande composition de roses rouges et d'anémones. Mon préféré pour la Saint-Valentin.",
-      "description": "",
+      "description": "Grande composition de roses rouges et d'anémones, un coup de cœur pour la Saint-Valentin.",
       "alt": "Illustration de cinq fleurs rondes rouges, roses et bordeaux dans un vase"
     }
   ]

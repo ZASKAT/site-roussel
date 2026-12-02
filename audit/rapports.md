@@ -7,8 +7,8 @@ Exporter les rapports au format HTML dans ce dossier. Garder les exports origina
 - Date et heure : accueil avant le titre, 2026-12-02 à 11 h 48; mesure intermédiaire après le titre, à 12 h 15; après alts et titres, à 12 h 29; après le remplacement du JPG par le SVG, à 14 h 36.
 - Navigateur / version : Opera 140.0 (Chromium 157); Lighthouse 13.5.0.
 - Appareil choisi dans Lighthouse : Moto G Power (2022), avec Slow 4G simulé.
-- Catégories mesurées : à noter et garder les mêmes avant/après.
-- Pages testées : toutes les pages demandées dans le projet.
+- Catégories mesurées : Performance, Accessibilité, Bonnes pratiques et SEO.
+- Pages ayant des mesures disponibles : Accueil et Bouquets. Les quatre autres pages restent à mesurer.
 
 ## Fichiers
 

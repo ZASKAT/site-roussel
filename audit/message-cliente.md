@@ -1,18 +1,18 @@
 # Message à Madame Roussel
 
-> À compléter après les corrections et les mesures. Remplacer les crochets uniquement avec des faits vérifiés. Supprimer cette note avant envoi.
+> Brouillon honnête à ce stade : les nouvelles mesures Lighthouse de toutes les pages et le test des données structurées restent à faire. Mettre à jour ce message après ces vérifications avant de l'envoyer.
 
 Bonjour Madame Roussel,
 
-Vous m'avez signalé que votre site n'apparaissait pas sur internet.
+Vous m'avez expliqué que vous aviez du mal à trouver votre site sur Google, notamment avec les recherches « fleuriste Blois » et « livraison de fleurs à Blois ».
 
-J'ai vérifié l'index. J'ai constaté que le site était pas correctement écrit.
+En vérifiant le site, j'ai trouvé une consigne qui demandait aux moteurs de recherche de ne pas ajouter la page d'accueil à leurs résultats, ainsi qu'un fichier qui leur interdisait d'explorer le site. J'ai retiré ces blocages. J'ai aussi clarifié les titres des pages et ajouté des descriptions propres à chacune.
 
-J'ai ensuite réarangé les titres, les images et le nom du site. Pour les bouquets, [indiquer les textes vérifiés ou les points encore à confirmer].
+J'ai ajouté des textes alternatifs aux images utiles, rédigé les descriptions des bouquets à partir de vos notes et conservé les indications de saison. J'ai également préparé un plan des pages du site pour les moteurs de recherche et les informations qui accompagnent les liens partagés sur Facebook.
 
-Après les corrections, les résultats Lighthouse sont bien meilleurs (score de 61 -> 100). Les rapports sont joints dans le dossier transmis.
+Les premiers rapports disponibles montraient un score SEO de 100 sur l'accueil et sur la page Bouquets. Ils datent toutefois d'avant les derniers changements. Je ne peux donc pas encore vous communiquer les résultats définitifs : je dois refaire les mesures sur les six pages et vérifier les informations qui peuvent être reprises par Google.
 
-Les moteurs de recherche décident eux-mêmes quand ils mettent leurs résultats à jour; je ne peux donc pas garantir une position précise ni un délai.
+Google décide lui-même quand il met ses résultats à jour. Je ne peux pas garantir une position précise ni un délai d'apparition.
 
 Bien cordialement,
 
