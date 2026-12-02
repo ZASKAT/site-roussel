@@ -27,7 +27,7 @@ Avant de modifier le code, lancer Lighthouse pour chaque page. Enregistrer les e
 | Page | URL testée | Appareil / réglages | Fichier du rapport |
 |---|---|---|---|
 | Accueil | `http://127.0.0.1:5500/index.html` | Moto G Power (2022), Slow 4G simulé, Opera 140.0 / Chromium 157, Lighthouse 13.5.0 | `lighthouse-avant-accueil.html`, `lighthouse-apres-titre-accueil.html` (intermédiaire) et `lighthouse-apres-alt-titres.html` |
-| Bouquets | `http://localhost:8080/bouquets` | À compléter | À compléter |
+| Bouquets | `http://127.0.0.1:5500/bouquets.html` | Lighthouse 13.5.0; mesure échouée `NO_FCP` | `lighthouse-echec-bouquets-no-fcp.html` (échec; à refaire) |
 | Ateliers | `http://localhost:8080/ateliers` | À compléter | À compléter |
 | Livraison | `http://localhost:8080/livraison` | À compléter | À compléter |
 | Contact | `http://localhost:8080/contact` | À compléter | À compléter |
@@ -102,6 +102,8 @@ Relancer Lighthouse sur les mêmes pages avec les mêmes réglages qu'à l'étap
 | Mentions légales | À relever | À relever | À relever | À relever | À relever | À relever | À relever | À relever |
 
 Ne pas inscrire de score avant d'avoir lu le rapport correspondant. Vérifier notamment le seuil SEO demandé (95) et qu'il n'y a pas de baisse en accessibilité ou en performance.
+
+La tentative de mesure de Bouquets du 2026-12-02 à 14 h 19 a échoué (`NO_FCP` : aucun contenu affiché pendant le chargement). Les scores contenus dans cet export sont des zéros/valeurs indisponibles liés à l'échec; ils ne sont pas reportés dans le tableau. Rapport : `lighthouse-echec-bouquets-no-fcp.html`. Mesure à refaire.
 
 ### Mesure intermédiaire de l'accueil
 
