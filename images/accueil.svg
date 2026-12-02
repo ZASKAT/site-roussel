@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title">
+  <title id="title">Bouquet de fleurs colorées dans un vase vert</title>
+  <rect width="400" height="400" fill="#F4DEDF"/>
+  <circle cx="200" cy="187" r="143" fill="#FBF7F1"/>
+  <path d="M54 365h292" fill="none" stroke="#E8C6CC" stroke-width="7" stroke-linecap="round"/>
+
+  <g fill="none" stroke="#5F7A61" stroke-width="3.5" stroke-linecap="round">
+    <path d="M200 254C174 223 122 199 94 174"/>
+    <path d="M200 254C168 213 130 164 105 138"/>
+    <path d="M200 254C179 207 151 151 145 116"/>
+    <path d="M200 254C194 209 185 170 183 133"/>
+    <path d="M200 254C207 208 220 153 221 103"/>
+    <path d="M200 254C218 215 244 174 255 145"/>
+    <path d="M200 254C231 218 283 186 314 171"/>
+    <path d="M200 254C246 219 281 175 292 139"/>
+  </g>
+
+  <g fill="#5F7A61">
+    <path d="M153 216c-19-4-30 4-36 17 18 5 31-1 36-17Z"/>
+    <path d="M155 219c15-17 30-17 42-9-11 17-26 21-42 9Z"/>
+    <path d="M181 235c-18-15-34-12-44-2 14 14 29 15 44 2Z"/>
+    <path d="M203 235c14-19 30-21 42-13-10 18-24 24-42 13Z"/>
+    <path d="M226 219c12-18 27-22 40-15-8 19-21 27-40 15Z"/>
+  </g>
+
+  <g transform="translate(94 174)" fill="#E07B5F">
+    <path d="M0-4C-4-8-7-12 0-17 7-12 4-8 0-4Z"/>
+    <path d="M0-4C-4-8-7-12 0-17 7-12 4-8 0-4Z" transform="rotate(72)"/>
+    <path d="M0-4C-4-8-7-12 0-17 7-12 4-8 0-4Z" transform="rotate(144)"/>
+    <path d="M0-4C-4-8-7-12 0-17 7-12 4-8 0-4Z" transform="rotate(216)"/>
+    <path d="M0-4C-4-8-7-12 0-17 7-12 4-8 0-4Z" transform="rotate(288)"/>
+    <circle r="5" fill="#E9B949"/>
+  </g>
+
+  <g fill="#A88BC7">
+    <path d="M141 151c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Z"/>
+    <path d="M149 155c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Z"/>
+    <path d="M288 169c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Z"/>
+    <path d="M296 172c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Zm0-9c-5-3-5-8 0-11 5 3 5 8 0 11Z"/>
+  </g>
+
+  <g transform="translate(183 133)" fill="#FFF">
+    <path d="M0-5C-6-10-10-16 0-22 10-16 6-10 0-5Z"/>
+    <path d="M0-5C-6-10-10-16 0-22 10-16 6-10 0-5Z" transform="rotate(60)"/>
+    <path d="M0-5C-6-10-10-16 0-22 10-16 6-10 0-5Z" transform="rotate(120)"/>
+    <path d="M0-5C-6-10-10-16 0-22 10-16 6-10 0-5Z" transform="rotate(180)"/>
+    <path d="M0-5C-6-10-10-16 0-22 10-16 6-10 0-5Z" transform="rotate(240)"/>
+    <path d="M0-5C-6-10-10-16 0-22 10-16 6-10 0-5Z" transform="rotate(300)"/>
+    <circle r="6" fill="#E9B949"/>
+  </g>
+
+  <g transform="translate(255 145)" fill="#E9B949">
+    <path d="M0-6C-7-12-11-18 0-25 11-18 7-12 0-6Z"/>
+    <path d="M0-6C-7-12-11-18 0-25 11-18 7-12 0-6Z" transform="rotate(72)"/>
+    <path d="M0-6C-7-12-11-18 0-25 11-18 7-12 0-6Z" transform="rotate(144)"/>
+    <path d="M0-6C-7-12-11-18 0-25 11-18 7-12 0-6Z" transform="rotate(216)"/>
+    <path d="M0-6C-7-12-11-18 0-25 11-18 7-12 0-6Z" transform="rotate(288)"/>
+    <circle r="7" fill="#E07B5F"/>
+  </g>
+
+  <g fill="#B83B5E">
+    <circle cx="105" cy="138" r="20"/>
+    <circle cx="221" cy="103" r="20" fill="#E98AA5"/>
+    <circle cx="314" cy="171" r="20"/>
+  </g>
+  <g fill="none" stroke="#7A2840" stroke-width="2.3" stroke-linecap="round">
+    <path d="M88 139a17 17 0 0 1 32-6m-26 7a10 10 0 0 1 18-5m-10 5a4 4 0 0 1 7 3"/>
+    <path d="M205 103a16 16 0 0 1 30-6m-24 7a9 9 0 0 1 16-5m-9 5a4 4 0 0 1 6 3"/>
+    <path d="M297 172a17 17 0 0 1 32-6m-26 7a10 10 0 0 1 18-5m-10 5a4 4 0 0 1 7 3"/>
+  </g>
+
+  <path d="M151 253h98l-13 96c-21 11-51 11-72 0Z" fill="#5F7A61"/>
+  <rect x="148" y="247" width="104" height="17" rx="8" fill="#9DB69A"/>
+</svg>
