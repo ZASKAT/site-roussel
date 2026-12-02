@@ -4,9 +4,9 @@ Exporter les rapports au format HTML dans ce dossier. Garder les exports origina
 
 ## Réglages des mesures
 
-- Date et heure : accueil avant le titre, 2026-12-02 à 11 h 48; mesure intermédiaire après le titre, 2026-12-02 à 12 h 15.
-- Navigateur / version : Chromium 157; Lighthouse 13.5.0.
-- Appareil choisi dans Lighthouse : Moto G Power, avec Slow 4G.
+- Date et heure : accueil avant le titre, 2026-12-02 à 11 h 48; mesure intermédiaire après le titre, à 12 h 15; mesure après alts et titres, à 12 h 29.
+- Navigateur / version : Opera 140.0 (Chromium 157); Lighthouse 13.5.0.
+- Appareil choisi dans Lighthouse : Moto G Power (2022), avec Slow 4G simulé.
 - Catégories mesurées : à noter et garder les mêmes avant/après.
 - Pages testées : toutes les pages demandées dans le projet.
 
@@ -14,7 +14,7 @@ Exporter les rapports au format HTML dans ce dossier. Garder les exports origina
 
 | Page | Rapport avant | Rapport après |
 |---|---|---|
-| Accueil | [lighthouse-avant-accueil.html](./lighthouse-avant-accueil.html) — export présent | [lighthouse-apres-titre-accueil.html](./lighthouse-apres-titre-accueil.html) — mesure intermédiaire après le titre; à refaire après les corrections d'indexation |
+| Accueil | [lighthouse-avant-accueil.html](./lighthouse-avant-accueil.html) — export présent | [lighthouse-apres-alt-titres.html](./lighthouse-apres-alt-titres.html) — mesure du 2026-12-02 à 12 h 29 |
 | Bouquets | À exporter | À exporter |
 | Ateliers | À exporter | À exporter |
 | Livraison | À exporter | À exporter |
@@ -23,4 +23,4 @@ Exporter les rapports au format HTML dans ce dossier. Garder les exports origina
 
 Pour chaque rapport, reporter les scores dans `audit-seo.md`. Ne pas recopier un score depuis une autre page ou une autre mesure.
 
-Les deux rapports de l'accueil affichent SEO 61, Performance 75, Accessibilité 91 et Bonnes pratiques 96. La mesure après le titre signale encore un blocage d'indexation; elle ne représente pas la mesure après la correction de ce blocage.
+La mesure intermédiaire [lighthouse-apres-titre-accueil.html](./lighthouse-apres-titre-accueil.html) affiche SEO 61, Performance 75, Accessibilité 91 et Bonnes pratiques 96; elle signale encore un blocage d'indexation. La nouvelle mesure affiche SEO 100, Performance 74, Accessibilité 100 et Bonnes pratiques 96. Elle confirme aussi le passage des audits d'indexation, d'attributs `alt` et d'ordre des titres.
